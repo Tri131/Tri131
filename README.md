@@ -1,5 +1,15 @@
-## Hi there 👋
+## Hi I'm Gayatri A 👋
+### Cloud, DevOps & Platform Engineer | AWS SAA-C03 Certified
 
+Enterprise Infrastructure & DevOps Engineer with **5+ years of experience** building automated, resilient cloud platforms, Kubernetes clusters, and Infrastructure as Code (IaC) solutions.
+
+- ☁️ **Cloud & Virtualization:** AWS (VPC, EC2, EKS, RDS, S3, IAM), VMware vSphere/ESXi, Horizon VDI
+- ⚙️ **Containers & Orchestration:** Kubernetes (RKE2, Rancher, EKS), Docker, Helm
+- 🏗️ **IaC & Config Management:** Terraform, Ansible, CloudFormation
+- 🔄 **CI/CD & Scripting:** GitHub Actions, GitLab CI, Python, Bash, PowerShell
+- 📊 **Observability & Security:** Prometheus, Grafana, CloudWatch, Linux Hardening, PKI/TLS
+
+📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/gap1312)
 <!--
 **Tri131/Tri131** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
